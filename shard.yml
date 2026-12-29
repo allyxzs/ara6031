@@ -1,0 +1,10 @@
+name: ara6031
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Local Commerce Planner — Map of neighborhood shops and services (ARA 6031, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6031:
+    main: src/main.cr
