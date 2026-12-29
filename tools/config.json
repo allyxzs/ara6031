@@ -1,0 +1,33 @@
+{
+ "n": 6031,
+ "name": "Local Commerce Planner",
+ "function": "Map of neighborhood shops and services",
+ "palette": "#8be9fd",
+ "layout": "rows",
+ "port": 60310,
+ "defaults": [
+  72.0,
+  18.0,
+  1.0,
+  7.0
+ ],
+ "result": [
+  54.0,
+  7.71,
+  25.0,
+  25.0
+ ],
+ "inputs": [
+  "Planned local shops and services",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M26 96 V50 h68 v46 M26 50 l6-24 h56 l6 24 M44 96 V70 h32 v26\" fill=\"none\" stroke=\"#8be9fd\" stroke-width=\"6\" stroke-linejoin=\"round\"/></svg>"
+}
